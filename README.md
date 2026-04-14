@@ -72,3 +72,7 @@ python compute\_fid.py
 
 \- Mirza \& Osindero, 2014
 
+
+
+All experiments were conducted using PyTorch.
+
