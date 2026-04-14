@@ -1,34 +1,74 @@
-# Generative Networks Project
+\# Generative Networks Project
+
+
 
 This repository contains implementations of:
 
-- Unconditional GAN (DCGAN-style)
-- Conditional GAN (CGAN)
 
-## Dataset
-The models were trained on a curated Elden Ring dataset (128×128 resolution).
 
-Dataset is not included due to size constraints.
-Please place dataset in:
-data/elden_ring_128/
+\- Unconditional GAN (DCGAN-style)
 
-## Structure
-- GAN/ → Unconditional GAN
-- CGAN/ → Conditional GAN
+\- Conditional GAN (CGAN)
 
-## Training
 
-cd GAN/scripts
-python train_gan.py
 
-cd CGAN/scripts
-python train_cgan.py
+\## Description
 
-## Evaluation
+This project investigates generative modeling on a high-variance dataset derived from Elden Ring. The objective is to compare unconditional and conditional generative models in terms of training stability, controllability, and output quality.
 
-python compute_fid.py
 
-## Notes
-- Uses DCGAN architecture
-- Includes label smoothing and TTUR
-- Outputs include generated samples and loss plots
+
+\## Dataset
+
+The dataset is not included due to size constraints.
+
+
+
+Place dataset in:
+
+data/elden\_ring\_128/
+
+
+
+\## Training
+
+
+
+cd GAN
+
+python train\_gan.py
+
+
+
+cd CGAN
+
+python train\_cgan.py
+
+
+
+\## Evaluation
+
+
+
+python compute\_fid.py
+
+
+
+\## Notes
+
+\- Based on DCGAN architecture (Radford et al., 2015)
+
+\- Includes label smoothing and TTUR
+
+\- Designed for reproducibility (no absolute paths)
+
+
+
+\## References
+
+\- Goodfellow et al., 2014
+
+\- Radford et al., 2015
+
+\- Mirza \& Osindero, 2014
+
